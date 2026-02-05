@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For Supriya ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+      font-family: "Segoe UI", sans-serif;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.96);
+      padding: 40px 30px;
+      border-radius: 22px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+      max-width: 430px;
+      width: 90%;
+      animation: fadeIn 1.2s ease;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .doors {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .door {
+      padding: 0;
+      width: 140px;
+      height: 180px;
+      border-radius: 12px 12px 6px 6px;
+      border: none;
+      background: linear-gradient(135deg, #8b5a3c 0%, #6b4423 100%);
+      color: white;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 600;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: slideUp 0.8s ease forwards;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .door::before {
+      content: '';
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      pointer-events: none;
+    }
+
+    .door::after {
+      content: '🚪';
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 20px;
+      opacity: 0.8;
+    }
+
+    .door:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      background: linear-gradient(135deg, #9d6a47 0%, #7b5230 100%);
+    }
+
+    .door-content {
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .door-icon {
+      font-size: 32px;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+    }
+
+    .door-label {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .message {
+      font-size: 18px;
+      margin-bottom: 25px;
+      line-height: 1.6;
+      animation: fadeIn 1s ease;
+    }
+
+    .question {
+      font-size: 18px;
+      margin-bottom: 18px;
+      font-weight: 500;
+      animation: fadeIn 1s ease;
+    }
+
+    .buttons {
+      position: relative;
+      height: 130px;
+      animation: fadeIn 1s ease;
+    }
+
+    button {
+      padding: 12px 22px;
+      font-size: 15px;
+      border-radius: 25px;
+      border: none;
+      cursor: pointer;
+    }
+
+    #yesBtn {
+      background: #f48fb1;
+      color: white;
+      position: absolute;
+      left: 50%;
+      top: 65px;
+      transform: translateX(-50%);
+    }
+
+    #noBtn {
+      background: #e0e0e0;
+      color: #333;
+      position: absolute;
+      left: 50%;
+      top: 15px;
+      transform: translateX(-50%);
+    }
+
+    .final {
+      display: none;
+      font-size: 20px;
+      line-height: 1.7;
+      color: #f48fb1;
+      font-weight: 500;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .petal {
+      position: absolute;
+      top: -20px;
+      font-size: 18px;
+      opacity: 0.5;
+      animation: fall 12s linear infinite;
+      z-index: 1;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fall {
+      from { transform: translateY(0); }
+      to { transform: translateY(120vh); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Instrumental music -->
+  <audio id="bgMusic" loop>
+    <source src="https://cdn.pixabay.com/audio/2022/10/03/audio_95f94f68cc.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Floating pastel petals -->
+  <div class="petal" style="left:10%;">🌸</div>
+  <div class="petal" style="left:35%; animation-delay:3s;">🌸</div>
+  <div class="petal" style="left:60%; animation-delay:6s;">🌸</div>
+  <div class="petal" style="left:85%; animation-delay:9s;">🌸</div>
+
+  <div class="card">
+    <h1 id="mainHeading">Hey Supriya 💖</h1>
+    <h1 id="afterDoorHeading" class="hidden">Oye! Supriyaaaaa! 💖</h1>
+    <p id="initialText">Before I ask you something, choose any door.</p>
+
+    <div class="doors" id="doors">
+      <div class="door" onclick="openDoor('heart')">
+        <div class="door-content">
+          <span class="door-icon">💝</span>
+          <span class="door-label">My Heart</span>
+        </div>
+      </div>
+      <div class="door" onclick="openDoor('smile')">
+        <div class="door-content">
+          <span class="door-icon">😊</span>
+          <span class="door-label">Your Smile</span>
+        </div>
+      </div>
+      <div class="door" onclick="openDoor('forever')">
+        <div class="door-content">
+          <span class="door-icon">♾️</span>
+          <span class="door-label">Our Forever</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="message hidden" id="message"></div>
+
+    <div class="hidden" id="interaction">
+      <div class="question">
+        Would you like to come a little closer?
+      </div>
+      <div class="buttons">
+        <button id="noBtn">No, I don't want to</button>
+        <button id="yesBtn">Come here ❤️</button>
+      </div>
+    </div>
+
+    <div class="final" id="finalMsg">
+      Yay 💖<br>
+      I don't know what I did to deserve you,<br>
+      but I know I'll spend my life choosing you.<br>
+      With all my love ❤️
+    </div>
+  </div>
+
+  <script>
+    const messageEl = document.getElementById("message");
+    const doorsEl = document.getElementById("doors");
+    const initialText = document.getElementById("initialText");
+    const mainHeading = document.getElementById("mainHeading");
+    const afterDoorHeading = document.getElementById("afterDoorHeading");
+    const interactionEl = document.getElementById("interaction");
+    const finalMsg = document.getElementById("finalMsg");
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const music = document.getElementById("bgMusic");
+
+    function openDoor(type) {
+      doorsEl.classList.add("hidden");
+      initialText.classList.add("hidden");
+      mainHeading.classList.add("hidden");
+      afterDoorHeading.classList.remove("hidden");
+      music.volume = 0.25;
+      music.play();
+
+      let text = "";
+      if (type === "heart") {
+        text = `Every beat has a little piece of you in it.<br>
+                Even when we're apart, I feel you here.`;
+      } else if (type === "smile") {
+        text = `Your smile is my favorite view in the world.<br>
+                It turns ordinary days into something magical.`;
+      } else {
+        text = `Every plan, every dream, every little moment I imagine…<br>
+                I see us in it, laughing, loving, together.`;
+      }
+
+      messageEl.innerHTML =
+        text + `<br><br><strong>No matter what door you chose, you always end up here 😉</strong>`;
+      messageEl.classList.remove("hidden");
+      interactionEl.classList.remove("hidden");
+    }
+
+    function moveNo() {
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 70;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+
+    // Detect when cursor gets close to No button (desktop)
+    document.addEventListener("mousemove", function(e) {
+      if (interactionEl.classList.contains("hidden")) return;
+
+      const btnRect = noBtn.getBoundingClientRect();
+      const btnCenterX = btnRect.left + btnRect.width / 2;
+      const btnCenterY = btnRect.top + btnRect.height / 2;
+
+      const distanceX = e.clientX - btnCenterX;
+      const distanceY = e.clientY - btnCenterY;
+      const distance = Math.sqrt(distanceX * distanceX + distanceY * distanceY);
+
+      // Move if cursor is within 100px
+      if (distance < 100) {
+        moveNo();
+      }
+    });
+
+    // Detect touch movement (mobile)
+    document.addEventListener("touchmove", function(e) {
+      if (interactionEl.classList.contains("hidden")) return;
+
+      const touch = e.touches[0];
+      const btnRect = noBtn.getBoundingClientRect();
+      const btnCenterX = btnRect.left + btnRect.width / 2;
+      const btnCenterY = btnRect.top + btnRect.height / 2;
+
+      const distanceX = touch.clientX - btnCenterX;
+      const distanceY = touch.clientY - btnCenterY;
+      const distance = Math.sqrt(distanceX * distanceX + distanceY * distanceY);
+
+      if (distance < 100) {
+        moveNo();
+      }
+    });
+
+    // Extra safety - prevent clicking
+    noBtn.addEventListener("click", function(e) {
+      e.preventDefault();
+      moveNo();
+    });
+
+    yesBtn.addEventListener("click", () => {
+      interactionEl.style.display = "none";
+      messageEl.style.display = "none";
+      afterDoorHeading.style.display = "none";
+      finalMsg.style.display = "block";
+      music.volume = 0.5;
+    });
+  </script>
+
+</body>
+</html>
